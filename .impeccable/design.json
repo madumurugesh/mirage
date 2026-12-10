@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T14:35:00.000Z",
+  "title": "Design System: Mirage",
+  "extensions": {
+    "colorMeta": {
+      "ledger-blue": {
+        "role": "primary",
+        "displayName": "Ledger Blue",
+        "canonical": "#2563eb",
+        "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#eff6ff"]
+      },
+      "ledger-blue-hover": {
+        "role": "primary",
+        "displayName": "Ledger Blue Hover",
+        "canonical": "#1d4ed8",
+        "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#bfdbfe", "#eff6ff"]
+      },
+      "ledger-blue-deep": {
+        "role": "primary",
+        "displayName": "Ledger Blue Deep",
+        "canonical": "#1e40af",
+        "tonalRamp": ["#172554", "#1e3a8a", "#1e40af", "#1d4ed8", "#2563eb", "#60a5fa", "#bfdbfe", "#eff6ff"]
+      },
+      "selection-ice": {
+        "role": "primary",
+        "displayName": "Selection Ice",
+        "canonical": "#eff6ff",
+        "tonalRamp": ["#172554", "#1e40af", "#2563eb", "#60a5fa", "#93c5fd", "#bfdbfe", "#dbeafe", "#eff6ff"]
+      },
+      "selection-border": {
+        "role": "primary",
+        "displayName": "Selection Border",
+        "canonical": "#bfdbfe",
+        "tonalRamp": ["#172554", "#1e3a8a", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#bfdbfe", "#eff6ff"]
+      },
+      "selection-focus-border": {
+        "role": "primary",
+        "displayName": "Selection Focus Border",
+        "canonical": "#93c5fd",
+        "tonalRamp": ["#172554", "#1e3a8a", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#bfdbfe", "#eff6ff"]
+      },
+      "cat-active-ink": {
+        "role": "secondary",
+        "displayName": "Cat Active Ink",
+        "canonical": "#0369a1",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#075985", "#0369a1", "#0284c7", "#38bdf8", "#bae6fd", "#f0f9ff"]
+      },
+      "cat-active-wash": {
+        "role": "secondary",
+        "displayName": "Cat Active Wash",
+        "canonical": "#f0f9ff",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#0369a1", "#0ea5e9", "#38bdf8", "#7dd3fc", "#e0f2fe", "#f0f9ff"]
+      },
+      "cat-active-edge": {
+        "role": "secondary",
+        "displayName": "Cat Active Edge",
+        "canonical": "#bae6fd",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#0369a1", "#0284c7", "#38bdf8", "#7dd3fc", "#bae6fd", "#f0f9ff"]
+      },
+      "teal-ink": {
+        "role": "secondary",
+        "displayName": "Teal Ink",
+        "canonical": "#0f766e",
+        "tonalRamp": ["#042f2e", "#134e4a", "#115e59", "#0f766e", "#0d9488", "#2dd4bf", "#99f6e4", "#f0fdfa"]
+      },
+      "teal-wash": {
+        "role": "secondary",
+        "displayName": "Teal Wash",
+        "canonical": "#f0fdfa",
+        "tonalRamp": ["#042f2e", "#134e4a", "#0f766e", "#14b8a6", "#2dd4bf", "#5eead4", "#ccfbf1", "#f0fdfa"]
+      },
+      "teal-edge": {
+        "role": "secondary",
+        "displayName": "Teal Edge",
+        "canonical": "#99f6e4",
+        "tonalRamp": ["#042f2e", "#134e4a", "#0f766e", "#0d9488", "#2dd4bf", "#5eead4", "#99f6e4", "#f0fdfa"]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#0f172a", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9", "#ffffff"]
+      },
+      "slate-chrome": {
+        "role": "neutral",
+        "displayName": "Slate Chrome",
+        "canonical": "#f8fafc",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"]
+      },
+      "slate-mist": {
+        "role": "neutral",
+        "displayName": "Slate Mist",
+        "canonical": "#f1f5f9",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "slate-hairline": {
+        "role": "neutral",
+        "displayName": "Slate Hairline",
+        "canonical": "#e2e8f0",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0"]
+      },
+      "slate-border": {
+        "role": "neutral",
+        "displayName": "Slate Border",
+        "canonical": "#cbd5e1",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#0f172a",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f8fafc"]
+      },
+      "slate-deep": {
+        "role": "neutral",
+        "displayName": "Slate Deep",
+        "canonical": "#334155",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f8fafc"]
+      },
+      "slate-secondary": {
+        "role": "neutral",
+        "displayName": "Slate Secondary",
+        "canonical": "#475569",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f8fafc"]
+      },
+      "slate-muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "canonical": "#64748b",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f8fafc"]
+      },
+      "stock-in-ink": {
+        "role": "semantic",
+        "displayName": "Stock In Ink",
+        "canonical": "#166534",
+        "tonalRamp": ["#052e16", "#14532d", "#166534", "#15803d", "#16a34a", "#4ade80", "#bbf7d0", "#f0fdf4"]
+      },
+      "stock-in-wash": {
+        "role": "semantic",
+        "displayName": "Stock In Wash",
+        "canonical": "#f0fdf4",
+        "tonalRamp": ["#052e16", "#14532d", "#166534", "#16a34a", "#4ade80", "#86efac", "#dcfce7", "#f0fdf4"]
+      },
+      "stock-in-edge": {
+        "role": "semantic",
+        "displayName": "Stock In Edge",
+        "canonical": "#bbf7d0",
+        "tonalRamp": ["#052e16", "#14532d", "#166534", "#16a34a", "#4ade80", "#86efac", "#bbf7d0", "#f0fdf4"]
+      },
+      "stock-in-dot": {
+        "role": "semantic",
+        "displayName": "Stock In Dot",
+        "canonical": "#16a34a",
+        "tonalRamp": ["#052e16", "#14532d", "#166534", "#16a34a", "#22c55e", "#4ade80", "#bbf7d0", "#f0fdf4"]
+      },
+      "stock-low-ink": {
+        "role": "semantic",
+        "displayName": "Stock Low Ink",
+        "canonical": "#92400e",
+        "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#d97706", "#fbbf24", "#fde68a", "#fffbeb"]
+      },
+      "stock-low-wash": {
+        "role": "semantic",
+        "displayName": "Stock Low Wash",
+        "canonical": "#fffbeb",
+        "tonalRamp": ["#451a03", "#78350f", "#92400e", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7", "#fffbeb"]
+      },
+      "stock-low-edge": {
+        "role": "semantic",
+        "displayName": "Stock Low Edge",
+        "canonical": "#fde68a",
+        "tonalRamp": ["#451a03", "#78350f", "#92400e", "#d97706", "#f59e0b", "#fcd34d", "#fde68a", "#fffbeb"]
+      },
+      "stock-low-dot": {
+        "role": "semantic",
+        "displayName": "Stock Low Dot",
+        "canonical": "#d97706",
+        "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#d97706", "#f59e0b", "#fde68a", "#fffbeb"]
+      },
+      "stock-out-ink": {
+        "role": "semantic",
+        "displayName": "Stock Out Ink",
+        "canonical": "#991b1b",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#dc2626", "#f87171", "#fecaca", "#fef2f2"]
+      },
+      "stock-out-wash": {
+        "role": "semantic",
+        "displayName": "Stock Out Wash",
+        "canonical": "#fef2f2",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#dc2626", "#ef4444", "#fca5a5", "#fee2e2", "#fef2f2"]
+      },
+      "stock-out-edge": {
+        "role": "semantic",
+        "displayName": "Stock Out Edge",
+        "canonical": "#fecaca",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#dc2626", "#ef4444", "#f87171", "#fecaca", "#fef2f2"]
+      },
+      "danger-red": {
+        "role": "semantic",
+        "displayName": "Danger Red",
+        "canonical": "#dc2626",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#dc2626", "#ef4444", "#fecaca", "#fef2f2"]
+      },
+      "danger-red-hover": {
+        "role": "semantic",
+        "displayName": "Danger Red Hover",
+        "canonical": "#b91c1c",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#dc2626", "#f87171", "#fecaca", "#fef2f2"]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Top command bar application title (Mirage)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Centered modal headers and empty-state titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Primary table cells, form inputs, and helper descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sticky column headers, form labels, status/taxonomy chips, and action buttons."
+      },
+      "mono": {
+        "displayName": "Mono (Tabular)",
+        "purpose": "PRD-XXXXX identifiers, chip counters, quantity steppers, pagination buttons, and %APPDATA% paths."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-popover",
+        "value": "0 10px 24px -6px rgba(15, 23, 42, 0.14), 0 2px 6px -1px rgba(15, 23, 42, 0.06)",
+        "purpose": "CustomSelect dropdown listboxes and fixed-position export menu."
+      },
+      {
+        "name": "shadow-overlay",
+        "value": "0 16px 36px -10px rgba(15, 23, 42, 0.2), 0 4px 14px -4px rgba(15, 23, 42, 0.08)",
+        "purpose": "Centered modal dialogs (Add/Edit Product, Settings, Import Preview) and bottom-right undo toast."
+      }
+    ],
+    "motion": [
+      {
+        "name": "transition-control",
+        "value": "150ms ease-out",
+        "purpose": "Background, border, chevron rotation, and foreground color transitions on buttons, chips, CustomSelect, and inputs."
+      },
+      {
+        "name": "transition-row",
+        "value": "120ms ease-out",
+        "purpose": "Table row hover highlights, pagination buttons, and stepper button state shifts."
+      },
+      {
+        "name": "modal-entrance",
+        "value": "150ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Centered modal dialog subtle scale-in animation (modalScaleIn)."
+      },
+      {
+        "name": "reduced-motion-override",
+        "value": "0.01ms !important",
+        "purpose": "Global animation and transition collapse under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary commitment action in the command bar and centered modal footers.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-primary\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg><span>Add Product</span></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--border-strong, #cbd5e1); font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); font-size: 0.8125rem; font-weight: 500; cursor: pointer; white-space: nowrap; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn-primary { background: var(--accent, #2563eb); border-color: var(--accent, #2563eb); color: #ffffff; font-weight: 600; } .ds-btn-primary:hover:not(:disabled) { background: var(--accent-hover, #1d4ed8); border-color: var(--accent-hover, #1d4ed8); } .ds-btn-primary:active:not(:disabled) { transform: translateY(0.5px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Standard neutral action button for Import, Export, Cancel, and backup controls.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-secondary\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"17 8 12 3 7 8\"/><line x1=\"12\" x2=\"12\" y1=\"3\" y2=\"15\"/></svg><span>Import</span></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--border-strong, #cbd5e1); font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); font-size: 0.8125rem; font-weight: 500; cursor: pointer; white-space: nowrap; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn-secondary { background: var(--bg-surface, #ffffff); color: var(--text-primary, #0f172a); } .ds-btn-secondary:hover:not(:disabled) { background: var(--bg-subtle, #f1f5f9); } .ds-btn-secondary:active:not(:disabled) { transform: translateY(0.5px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; } .ds-btn-secondary:disabled { opacity: 0.45; cursor: not-allowed; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Compact destructive action used inside the bulk selection toolbar.",
+      "html": "<button type=\"button\" class=\"ds-btn-danger\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 6h18\"/><path d=\"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6\"/><path d=\"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2\"/></svg><span>Delete Selected</span></button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 28px; padding: 0 9px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--danger, #dc2626); background: var(--danger, #dc2626); color: #ffffff; font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); font-size: 0.75rem; font-weight: 500; cursor: pointer; white-space: nowrap; transition: background-color 150ms ease-out, border-color 150ms ease-out; } .ds-btn-danger:hover:not(:disabled) { background: var(--danger-hover, #b91c1c); border-color: var(--danger-hover, #b91c1c); } .ds-btn-danger:active:not(:disabled) { transform: translateY(0.5px); } .ds-btn-danger:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "CustomSelect Trigger & Input",
+      "kind": "input",
+      "refersTo": "select-trigger",
+      "description": "Custom-styled filter dropdown trigger paired with toolbar search input.",
+      "html": "<div style=\"display:flex;gap:8px;align-items:center;flex-wrap:wrap\"><div class=\"ds-search-box\"><svg class=\"ds-search-icon\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input type=\"text\" class=\"ds-search-input\" placeholder=\"Search code, name, category, group (/)\" aria-label=\"Search inventory\" /></div><button type=\"button\" class=\"ds-select-trigger\"><span>All Categories</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button></div>",
+      "css": ".ds-search-box { position: relative; width: 280px; max-width: 100%; } .ds-search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text-muted, #64748b); pointer-events: none; } .ds-search-input { width: 100%; height: 34px; padding: 0 30px 0 32px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--border-strong, #cbd5e1); background: var(--bg-surface, #ffffff); color: var(--text-primary, #0f172a); font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); font-size: 0.8125rem; caret-color: var(--accent, #2563eb); transition: border-color 150ms ease-out; } .ds-search-input:hover { border-color: #94a3b8; } .ds-search-input:focus-visible, .ds-select-trigger:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; } .ds-select-trigger { height: 34px; min-width: 154px; padding: 0 10px 0 12px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--border-strong, #cbd5e1); background: var(--bg-surface, #ffffff); color: var(--text-primary, #0f172a); font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); font-size: 0.8125rem; font-weight: 500; display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer; transition: border-color 150ms ease-out, background-color 150ms ease-out; } .ds-select-trigger:hover { border-color: #94a3b8; background: var(--bg-chrome, #f8fafc); }"
+    },
+    {
+      "name": "Stock Status Filter Chips",
+      "kind": "nav",
+      "refersTo": "status-chip",
+      "description": "Top-bar rounded-rectangle status filter tabs with 2px square dots and boxed monospace counters.",
+      "html": "<nav class=\"ds-status-tabs\" aria-label=\"Stock status filters\"><button type=\"button\" class=\"ds-status-chip is-active\"><span>All</span><span class=\"ds-count-num\">5</span></button><button type=\"button\" class=\"ds-status-chip\"><span class=\"ds-status-dot in\"></span><span>In Stock</span><span class=\"ds-count-num\">2</span></button><button type=\"button\" class=\"ds-status-chip\"><span class=\"ds-status-dot low\"></span><span>Low Stock</span><span class=\"ds-count-num\">2</span></button><button type=\"button\" class=\"ds-status-chip\"><span class=\"ds-status-dot out\"></span><span>Out of Stock</span><span class=\"ds-count-num\">1</span></button></nav>",
+      "css": ".ds-status-tabs { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; } .ds-status-chip { display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 11px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--border-default, #e2e8f0); background: var(--bg-chrome, #f8fafc); color: var(--text-secondary, #475569); font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); font-size: 0.8125rem; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-status-chip:hover { background: var(--bg-subtle, #f1f5f9); border-color: var(--border-strong, #cbd5e1); color: var(--text-primary, #0f172a); } .ds-status-chip:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; } .ds-status-chip.is-active { background: var(--accent-tint, #eff6ff); border-color: #93c5fd; color: var(--accent-hover, #1d4ed8); font-weight: 600; } .ds-status-dot { width: 7px; height: 7px; border-radius: 2px; flex-shrink: 0; } .ds-status-dot.in { background: #16a34a; } .ds-status-dot.low { background: #d97706; } .ds-status-dot.out { background: #dc2626; } .ds-count-num { font-family: var(--font-mono, \"Cascadia Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 0.75rem; padding: 1px 5px; border-radius: 4px; background: rgba(15, 23, 42, 0.05); }"
+    },
+    {
+      "name": "Taxonomy & Status Badges",
+      "kind": "chip",
+      "refersTo": "status-chip",
+      "description": "Uniform 6px rounded-rectangle badges distinguishing SKU, Category, Product Group, and Stock Status.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-code-badge\">PRD-4K9M2</span><span class=\"ds-cat-active\">Active</span><span class=\"ds-cat-passive\">Passive</span><span class=\"ds-group-chip\">Resistors</span><span class=\"ds-status-badge in\"><span class=\"ds-dot in\"></span>In Stock</span><span class=\"ds-status-badge low\"><span class=\"ds-dot low\"></span>Low Stock</span><span class=\"ds-status-badge out\"><span class=\"ds-dot out\"></span>Out of Stock</span></div>",
+      "css": ".ds-badge-row { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); } .ds-code-badge { font-family: var(--font-mono, \"Cascadia Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 0.8125rem; font-weight: 600; color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: var(--radius-sm, 6px); padding: 2px 7px; } .ds-cat-active, .ds-cat-passive, .ds-group-chip { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: var(--radius-sm, 6px); font-size: 0.75rem; font-weight: 600; border: 1px solid transparent; } .ds-cat-active { background: #f0f9ff; border-color: #bae6fd; color: #0369a1; } .ds-cat-passive { background: #f1f5f9; border-color: #cbd5e1; color: #334155; } .ds-group-chip { background: #f8fafc; border-color: #e2e8f0; color: #0f766e; font-weight: 500; } .ds-status-badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: var(--radius-sm, 6px); font-size: 0.75rem; font-weight: 600; border: 1px solid transparent; } .ds-status-badge.in { color: var(--status-in-fg, #166534); background: var(--status-in-bg, #f0fdf4); border-color: var(--status-in-border, #bbf7d0); } .ds-status-badge.low { color: var(--status-low-fg, #92400e); background: var(--status-low-bg, #fffbeb); border-color: var(--status-low-border, #fde68a); } .ds-status-badge.out { color: var(--status-out-fg, #991b1b); background: var(--status-out-bg, #fef2f2); border-color: var(--status-out-border, #fecaca); } .ds-dot { width: 7px; height: 7px; border-radius: 2px; } .ds-dot.in { background: #16a34a; } .ds-dot.low { background: #d97706; } .ds-dot.out { background: #dc2626; }"
+    },
+    {
+      "name": "Inline Quantity Stepper",
+      "kind": "custom",
+      "refersTo": "input-field",
+      "description": "Composite atomic -/+ stepper and click-to-edit tabular quantity control inside table rows.",
+      "html": "<div class=\"ds-qty-stepper\"><button type=\"button\" class=\"ds-qty-step-btn\" aria-label=\"Decrease quantity\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/></svg></button><button type=\"button\" class=\"ds-qty-value-btn\" title=\"Click to enter exact quantity\">240</button><button type=\"button\" class=\"ds-qty-step-btn\" aria-label=\"Increase quantity\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></button></div>",
+      "css": ".ds-qty-stepper { display: inline-flex; align-items: center; border: 1px solid var(--border-strong, #cbd5e1); border-radius: var(--radius-sm, 6px); background: var(--bg-surface, #ffffff); } .ds-qty-step-btn { width: 28px; height: 28px; border: none; background: var(--bg-chrome, #f8fafc); color: var(--text-primary, #0f172a); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background-color 120ms ease-out; } .ds-qty-step-btn:first-child { border-top-left-radius: calc(var(--radius-sm, 6px) - 1px); border-bottom-left-radius: calc(var(--radius-sm, 6px) - 1px); } .ds-qty-step-btn:last-child { border-top-right-radius: calc(var(--radius-sm, 6px) - 1px); border-bottom-right-radius: calc(var(--radius-sm, 6px) - 1px); } .ds-qty-step-btn:hover:not(:disabled) { background: var(--border-default, #e2e8f0); } .ds-qty-step-btn:disabled { color: #cbd5e1; cursor: not-allowed; } .ds-qty-step-btn:focus-visible, .ds-qty-value-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; } .ds-qty-value-btn { min-width: 52px; height: 28px; padding: 0 8px; border: none; border-left: 1px solid var(--border-default, #e2e8f0); border-right: 1px solid var(--border-default, #e2e8f0); background: var(--bg-surface, #ffffff); color: var(--text-primary, #0f172a); font-family: var(--font-mono, \"Cascadia Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 0.8125rem; font-weight: 700; cursor: text; } .ds-qty-value-btn:hover { background: var(--bg-hover, #f8fafc); }"
+    },
+    {
+      "name": "Paginated Ledger Table Card",
+      "kind": "card",
+      "refersTo": "table-container",
+      "description": "Flat 1px-bordered white container with column-tinted headers and anchored pagination bar.",
+      "html": "<div class=\"ds-table-card\"><table class=\"ds-inv-table\"><thead><tr><th class=\"col-id\">Product ID</th><th>Name</th><th class=\"col-cat\">Category</th><th class=\"col-grp\">Product Group</th></tr></thead><tbody><tr><td><span style=\"font-family:var(--font-mono,monospace);color:#1d4ed8;font-weight:600\">PRD-4K9M2</span></td><td>10k Ohm 0805 Resistor</td><td>Active</td><td>Resistors</td></tr></tbody></table><div class=\"ds-pagination\"><span>Showing <strong>1–1</strong> of <strong>1</strong></span><div class=\"ds-page-controls\"><button type=\"button\" class=\"ds-page-btn is-active\">1</button><button type=\"button\" class=\"ds-page-btn\">2</button></div></div></div>",
+      "css": ".ds-table-card { background: var(--bg-surface, #ffffff); border: 1px solid var(--border-default, #e2e8f0); border-radius: var(--radius-md, 8px); overflow: hidden; font-family: var(--font-sans, \"Plus Jakarta Sans\", \"Segoe UI\", sans-serif); } .ds-inv-table { width: 100%; border-collapse: collapse; } .ds-inv-table th { background: #f1f5f9; border-bottom: 1px solid var(--border-strong, #cbd5e1); border-right: 1px solid #e2e8f0; padding: 0 12px; height: 40px; text-align: left; font-size: 0.75rem; font-weight: 700; color: var(--text-secondary, #475569); } .ds-inv-table th:last-child { border-right: none; } .ds-inv-table th.col-id { background: #eff6ff; color: #1e40af; } .ds-inv-table th.col-cat { background: #f0f9ff; color: #0369a1; } .ds-inv-table th.col-grp { background: #f0fdfa; color: #0f766e; } .ds-inv-table td { padding: 9px 12px; font-size: 0.875rem; color: var(--text-primary, #0f172a); border-right: 1px solid #f1f5f9; } .ds-inv-table td:last-child { border-right: none; } .ds-pagination { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: var(--bg-chrome, #f8fafc); border-top: 1px solid var(--border-default, #e2e8f0); font-size: 0.8125rem; color: var(--text-secondary, #475569); } .ds-page-controls { display: inline-flex; gap: 4px; } .ds-page-btn { min-width: 30px; height: 30px; padding: 0 8px; border-radius: var(--radius-sm, 6px); border: 1px solid var(--border-default, #e2e8f0); background: var(--bg-surface, #ffffff); color: var(--text-secondary, #475569); font-family: var(--font-mono, \"Cascadia Mono\", monospace); font-size: 0.75rem; font-weight: 600; cursor: pointer; transition: background-color 120ms ease-out; } .ds-page-btn:hover { background: var(--bg-subtle, #f1f5f9); color: var(--text-primary, #0f172a); } .ds-page-btn.is-active { background: var(--accent, #2563eb); border-color: var(--accent, #2563eb); color: #ffffff; } .ds-page-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Offline Workbench Ledger",
+    "overview": "Mirage is a Windows desktop inventory utility designed for a single offline operator working under bright office or workshop lighting. Its visual language follows a crisp Category Standard desktop-ledger model: pure white table cells anchored inside cool slate chrome, hairline column and row dividers, subtle cool-tinted header differentiation, and zero marketing ornament. Every surface optimizes for immediate scanning of product codes, categories, product groups, stock quantities, and low-stock exceptions from a single paginated ledger.\n\nDensity is calibrated for rapid daily lookup and keyboard-friendly adjustment. Primary actions and rounded-rectangle status filter chips sit in a persistent command bar above a full-height scrollable ledger table with an anchored pagination footer, while secondary workflows—creating or editing a product, adjusting global thresholds and backups, or validating bulk spreadsheet imports—open in centered modal dialogs (500px compact form dialogs and 780px pre-flight import previews) rather than side drawers. Color carries strict operational meaning: blue drives commitments and SKU identity, cool sky/teal hues distinguish taxonomy columns from neutral structure, and green/amber/red are reserved exclusively for stock health and destructive confirmation.",
+    "keyCharacteristics": [
+      "Crisp white ledger surface (#ffffff) framed by cool slate chrome (#f8fafc) and subtle 1px vertical/horizontal cell gridlines (#e2e8f0 / #f1f5f9).",
+      "Self-hosted variable Plus Jakarta Sans UI typography paired with Cascadia Mono tabular numerals for PRD-XXXXX codes, quantities, and pagination controls.",
+      "Uniform rounded-rectangle geometry (6px radius) across filter chips, status badges, category/group tags, buttons, and inputs—eliminating pill shapes completely.",
+      "Column-differentiated header and taxonomy tints (#eff6ff for Product ID, #f0f9ff for Active Category, #f0fdfa for Product Group) clearly separated from semantic In/Low/Out stock health badges.",
+      "Centered modal dialogs (500px and 780px) and custom-styled dropdown menus (CustomSelect) replacing native browser <select> popups."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Isolation Rule",
+        "body": "Green, amber, and red tints are restricted strictly to stock health indicators, import validation states, and destructive deletion controls; SKU, Category, and Product Group columns use cool blue/sky/teal/slate hues so taxonomy never competes with stock urgency.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue-for-Commitment Rule",
+        "body": "Ledger Blue (#2563eb) appears only on primary commitment actions, active page buttons, focus rings, native checkboxes, and the MirageLogo tile—never as decorative section banners or multi-card backgrounds.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Alignment Rule",
+        "body": "Every numeric counter, quantity stepper, SKU identifier (PRD-XXXXX), summary count, and pagination button must use Cascadia Mono with font-variant-numeric: tabular-nums so rapid +/- adjustments and paging never shift column alignment.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Table Viewport Rule",
+        "body": "The main workspace holds one full-height paginated ledger table inside .workspace-main rather than splitting inventory across multi-column cards or dashboard widgets; secondary forms open in centered modal dialogs (.modal-panel) without navigating away from the ledger.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Resting ledger surfaces, cards, chips, inputs, and buttons carry zero drop shadow; elevation shadows are reserved exclusively for transient overlays (z-index >= 60).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve 1px solid #e2e8f0 hairline dividers and #ffffff over #f8fafc tonal separation across all ledger views and centered modal dialogs.",
+      "Do render every PRD-XXXXX code, item count, status chip counter, pagination button, and quantity control in Cascadia Mono with font-variant-numeric: tabular-nums.",
+      "Do maintain uniform 6px rounded-rectangle geometry (var(--radius-sm)) across filter chips, status badges, category/group tags, buttons, and inputs.",
+      "Do keep taxonomy differentiation tints (blue/sky/teal/slate) visually distinct from semantic green/amber/red stock health badges.",
+      "Do use CustomSelect instead of native <select> elements so dropdown menus stay matched to the slate surface palette and Shadow Vocabulary."
+    ],
+    "donts": [
+      "Don't introduce 999px pill badges, marketing hero banners, decorative card grids, dark-mode neon accents, or gradient fills anywhere in the desktop workspace.",
+      "Don't apply drop shadows to the main .table-card, toolbar chips, pagination buttons, or form fields at rest (shadows belong only on z-index >= 60 overlays).",
+      "Don't reuse semantic green, amber, or red hues for neutral product categories, groups, or decorative icons.",
+      "Don't replace the inline +/- quantity stepper or click-to-edit count cell with a modal confirmation dialog for routine stock adjustments."
+    ]
+  }
+}
